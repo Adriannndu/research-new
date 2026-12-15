@@ -43,8 +43,7 @@ def read_events(path):
     return hdr, parts
 
 hdr, parts = read_events("124xe112sn_pi_nch_90k.data")
-
-hdr, parts = read_events("124xe112sn_pi_nch_90k.data")     # function from before
+ # function from before
 
 # Momenta: GeV/c -> MeV/c
 for c in ["px", "py", "pz"]:
